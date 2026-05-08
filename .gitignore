@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+build/
+*.spec
+cf_tunnel.py
+cf_ws_tunnel.py
